@@ -1,0 +1,1 @@
+# Equipment-failure-detection-frontend
